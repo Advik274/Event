@@ -1,0 +1,50 @@
+{
+  "app_state": {
+    "current_phase": "setup",
+    "phase1_round": 0,
+    "phase1_round_active": false,
+    "current_question": null,
+    "phase2_paused": false,
+    "phase2_timer_end": null,
+    "phase2_paused_remaining_ms": null,
+    "phase3_timer_end": null,
+    "phase3_paused": false,
+    "phase3_paused_remaining_ms": null,
+    "battery_drain_interval_ms": 60000,
+    "battery_drain_percent_per_tick": 2,
+    "phase3_problem": null,
+    "results_reveal_index": -1,
+    "master_paused": false,
+    "master_paused_at": null,
+    "master_pause_reason": "",
+    "event_config": {
+      "event_name": "DOMINANCE",
+      "college_name": "",
+      "phases_enabled": [
+        "phase1",
+        "phase2",
+        "phase3"
+      ],
+      "phase1_rounds": 5,
+      "phase2_duration_min": 90,
+      "phase3_duration_min": 150,
+      "battery_drain_rate": 2,
+      "battery_attempt_cost": 5,
+      "battery_capture_gain": 20,
+      "speed_demo_enabled": false,
+      "speed_demo_duration_sec": 90,
+      "audience_weight_percent": 10
+    },
+    "speed_demo_current_team_id": null,
+    "speed_demo_timer_end": null,
+    "speed_demo_order": [],
+    "speed_demo_done_ids": []
+  },
+  "teams": [],
+  "zones": [],
+  "audience_votes": {},
+  "used_question_ids": [],
+  "used_zone_problem_ids": [],
+  "event_log": [],
+  "phase_history": []
+}
