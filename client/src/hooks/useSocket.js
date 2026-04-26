@@ -45,6 +45,11 @@ export function getSocket() {
   return socketInstance;
 }
 
+/**
+ * Custom hook to manage Socket.IO event handlers.
+ * Automatically registers and cleans up handlers on mount/unmount.
+ * @param {Record<string, Function>} handlers - Event name to handler function mapping
+ */
 export function useSocket(handlers) {
   const handlersRef = useRef(handlers);
   handlersRef.current = handlers;
